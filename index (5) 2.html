@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pradyumn Birkhani | Entrepreneur &amp; Marketer</title>
+<meta name="description" content="Pradyumn Birkhani — Entrepreneur, Marketer, Speaker. Portfolio, case studies, and resume.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐐</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#151221;
+    --paper:#FFFCF5;
+    --pink:#FF3E88;
+    --pink-deep:#E01468;
+    --lime:#D4FF3D;
+    --purple:#6C4CE0;
+    --sky:#3EC6FF;
+    --muted:#5B566B;
+    --line:var(--ink);
+    --shadow-off:6px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;font-size:16px;line-height:1.6;
+    background-image:radial-gradient(circle, #15122115 1.5px, transparent 1.5px);background-size:22px 22px;}
+  h1,h2,h3,h4{font-family:'Archivo Black',sans-serif;margin:0;color:var(--ink);text-transform:uppercase;letter-spacing:-.01em;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  ul{margin:0;padding:0;list-style:none;}
+  button{font-family:inherit;}
+
+  ::selection{background:var(--lime);color:var(--ink);}
+
+  /* ===== Top nav ===== */
+  .topnav{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:3px solid var(--ink);
+    display:flex;align-items:center;justify-content:space-between;padding:14px 32px;}
+  .nav-brand{display:flex;align-items:center;gap:10px;font-family:'Archivo Black',sans-serif;font-size:1rem;}
+  .nav-brand .dot{width:12px;height:12px;background:var(--pink);border:2px solid var(--ink);border-radius:50%;}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap;}
+  .nav-links a{padding:8px 12px;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.02em;
+    border-radius:999px;transition:background .15s ease, transform .15s ease;}
+  .nav-links a:hover{background:var(--lime);transform:translateY(-1px);}
+  .nav-links a.active{background:var(--ink);color:var(--paper);}
+  .burger{display:none;width:40px;height:40px;border:2.5px solid var(--ink);background:var(--lime);
+    align-items:center;justify-content:center;flex-direction:column;gap:4px;cursor:pointer;}
+  .burger span{width:18px;height:2.5px;background:var(--ink);display:block;}
+  .mobile-menu{display:none;background:var(--paper);border-bottom:3px solid var(--ink);padding:10px 20px 18px;}
+  .mobile-menu.open{display:block;}
+  .mobile-menu a{display:block;padding:10px 0;font-weight:700;text-transform:uppercase;font-size:.85rem;
+    border-bottom:1px dashed #cfcabf;}
+
+  main{max-width:980px;margin:0 auto;padding:0 32px;}
+  section{margin:100px 0;scroll-margin-top:90px;}
+  section:first-of-type{margin-top:0;}
+
+  .sticker{display:inline-block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:.72rem;
+    text-transform:uppercase;letter-spacing:.04em;background:var(--lime);border:2.5px solid var(--ink);
+    padding:5px 12px;border-radius:999px;transform:rotate(-3deg);box-shadow:3px 3px 0 var(--ink);}
+
+  .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:30px;}
+  .sec-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);}
+  .sec-num{font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--pink);font-size:.9rem;
+    background:var(--ink);color:var(--lime);padding:4px 10px;border-radius:6px;}
+  .sec-sub{color:var(--muted);font-size:.92rem;margin-top:-18px;margin-bottom:26px;font-weight:500;}
+
+  /* ===== Hero ===== */
+  .hero{padding:64px 0 0;display:flex;gap:44px;align-items:center;flex-wrap:wrap;}
+  .hero-text{flex:1;min-width:300px;}
+  .hero-badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+  .hero-badges .sticker:nth-child(2){background:var(--pink);color:#fff;transform:rotate(2deg);}
+  .hero-badges .sticker:nth-child(3){background:var(--purple);color:#fff;transform:rotate(-1.5deg);}
+  .hero h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.02;}
+  .hero h1 .hl{background:var(--lime);padding:0 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone;}
+  .hero .roles{margin-top:20px;font-size:1.15rem;font-weight:600;color:var(--pink-deep);font-family:'Space Grotesk',sans-serif;height:1.6em;}
+  .hero .roles .cursor{color:var(--ink);}
+  .hero .cta-row{margin-top:32px;display:flex;gap:16px;flex-wrap:wrap;}
+
+  .btn{display:inline-block;padding:13px 26px;font-weight:700;font-size:.9rem;text-transform:uppercase;
+    letter-spacing:.02em;border:3px solid var(--ink);border-radius:10px;cursor:pointer;
+    box-shadow:5px 5px 0 var(--ink);background:var(--paper);color:var(--ink);
+    transition:transform .12s ease, box-shadow .12s ease;}
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink);}
+  .btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink);}
+  .btn-pink{background:var(--pink);color:#fff;}
+  .btn-lime{background:var(--lime);color:var(--ink);}
+
+  .hero-photo-wrap{position:relative;flex-shrink:0;}
+  .hero-photo{width:220px;height:220px;object-fit:cover;border:4px solid var(--ink);border-radius:16px;
+    transform:rotate(3deg);box-shadow:8px 8px 0 var(--pink);background:#fff;}
+  .hero-photo-tag{position:absolute;bottom:-14px;left:-18px;transform:rotate(-8deg);}
+
+  /* Marquee */
+  .marquee{margin-top:56px;background:var(--ink);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);
+    overflow:hidden;padding:14px 0;}
+  .marquee-track{display:flex;width:max-content;animation:scrollmarquee 26s linear infinite;}
+  .marquee-track span{color:var(--lime);font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1rem;
+    text-transform:uppercase;padding:0 28px;white-space:nowrap;}
+  .marquee-track span:nth-child(odd){color:var(--pink);}
+  @keyframes scrollmarquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* Quick stats */
+  .quickstats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px;}
+  .qstat{border:3px solid var(--ink);border-radius:12px;padding:18px;background:#fff;box-shadow:5px 5px 0 var(--ink);}
+  .qstat:nth-child(1){background:#FFF0F6;}
+  .qstat:nth-child(2){background:#F1FFDA;}
+  .qstat:nth-child(3){background:#EFEBFF;}
+  .qstat:nth-child(4){background:#E6F8FF;}
+  .qstat .num{font-family:'Archivo Black',sans-serif;font-size:1.7rem;}
+  .qstat .lbl{font-size:.76rem;color:var(--muted);margin-top:4px;font-weight:600;}
+
+  /* About */
+  .about-text{max-width:66ch;color:var(--ink);font-size:1.15rem;font-weight:500;font-family:'Space Grotesk',sans-serif;line-height:1.5;}
+
+  /* Journey */
+  .journey-box{border:3px solid var(--ink);border-radius:14px;background:#fff;padding:30px 30px 22px;box-shadow:6px 6px 0 var(--ink);}
+  .journey-display{min-height:118px;margin-bottom:26px;}
+  .journey-date{font-family:'Space Grotesk',sans-serif;font-size:.8rem;color:#fff;font-weight:700;
+    background:var(--pink);display:inline-block;padding:3px 10px;border-radius:6px;}
+  .journey-title{font-size:1.2rem;font-weight:800;margin-top:10px;font-family:'Space Grotesk',sans-serif;}
+  .journey-sub{color:var(--purple);font-size:.9rem;font-weight:700;margin-top:2px;}
+  .journey-desc{color:var(--muted);font-size:.94rem;margin-top:8px;max-width:60ch;font-weight:500;}
+  .journey-track-wrap{position:relative;padding:0 4px;}
+  input[type="range"].journey-slider{-webkit-appearance:none;appearance:none;width:100%;height:6px;
+    background:var(--ink);border-radius:3px;outline:none;margin:0;position:relative;z-index:2;}
+  input[type="range"].journey-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;
+    width:24px;height:24px;border-radius:50%;background:var(--lime);border:3px solid var(--ink);cursor:pointer;
+    transition:transform .15s ease;}
+  input[type="range"].journey-slider::-webkit-slider-thumb:hover{transform:scale(1.15);}
+  input[type="range"].journey-slider::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
+    background:var(--lime);border:3px solid var(--ink);cursor:pointer;}
+  .journey-marks{display:flex;justify-content:space-between;margin-top:12px;padding:0 2px;}
+  .journey-mark{font-size:.7rem;color:var(--muted);font-family:'Space Grotesk',sans-serif;cursor:pointer;
+    text-align:center;flex:1;font-weight:700;transition:color .15s ease;}
+  .journey-mark.active{color:var(--pink-deep);}
+  .journey-mark:hover{color:var(--purple);}
+
+  /* Timeline (education) */
+  .timeline{border-left:4px solid var(--ink);padding-left:28px;}
+  .t-item{position:relative;padding-bottom:34px;}
+  .t-item:last-child{padding-bottom:0;}
+  .t-item::before{content:'';position:absolute;left:-37px;top:4px;width:14px;height:14px;border-radius:50%;
+    background:var(--lime);border:3px solid var(--ink);}
+  .t-date{font-family:'Space Grotesk',sans-serif;font-size:.78rem;color:var(--pink-deep);font-weight:700;}
+  .t-title{font-size:1.1rem;font-weight:800;margin-top:2px;font-family:'Space Grotesk',sans-serif;}
+  .t-sub{color:var(--purple);font-size:.88rem;font-weight:700;margin-top:2px;}
+  .t-list{margin-top:8px;color:var(--muted);font-size:.92rem;}
+  .t-list li{padding-left:16px;position:relative;margin-bottom:4px;}
+  .t-list li::before{content:'★';position:absolute;left:0;color:var(--pink);font-size:.7rem;top:5px;}
+
+  /* Cards */
+  .card{padding:24px 26px;border:3px solid var(--ink);border-radius:14px;margin-bottom:18px;background:#fff;
+    box-shadow:5px 5px 0 var(--ink);transition:transform .15s ease, box-shadow .15s ease;}
+  .card:nth-child(odd){transform:rotate(-.4deg);}
+  .card:nth-child(even){transform:rotate(.4deg);}
+  .card:hover{transform:translate(-2px,-2px) rotate(0deg);box-shadow:7px 7px 0 var(--ink);}
+  .card-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;}
+  .card-title{font-size:1.08rem;font-weight:800;font-family:'Space Grotesk',sans-serif;}
+  .card-sub{color:var(--purple);font-size:.88rem;font-weight:700;margin-top:2px;}
+  .card-date{font-family:'Space Grotesk',sans-serif;font-size:.78rem;color:#fff;background:var(--ink);
+    padding:3px 9px;border-radius:6px;white-space:nowrap;}
+  .card-desc{margin-top:12px;color:var(--muted);font-size:.93rem;}
+  .card-desc li{padding-left:16px;position:relative;margin-bottom:6px;}
+  .card-desc li::before{content:'→';position:absolute;left:0;color:var(--pink);font-weight:700;}
+  .featured-tag{display:inline-block;background:var(--pink);color:#fff;font-size:.72rem;font-weight:800;
+    padding:4px 12px;border-radius:999px;margin-bottom:12px;text-transform:uppercase;transform:rotate(-2deg);
+    border:2px solid var(--ink);}
+
+  /* Case study */
+  .case-study{border:3px solid var(--ink);border-radius:16px;background:#fff;padding:32px;box-shadow:7px 7px 0 var(--purple);}
+  .case-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:8px;}
+  .case-head h3{font-size:1.2rem;font-family:'Space Grotesk',sans-serif;text-transform:none;}
+  .case-meta{color:var(--muted);font-size:.9rem;margin-bottom:24px;font-weight:500;}
+
+  .media-panel{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:26px;}
+  .media-photos{flex:2;min-width:260px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+  .media-photos img{width:100%;height:120px;object-fit:cover;border-radius:8px;cursor:pointer;
+    transition:transform .18s ease;border:2.5px solid var(--ink);}
+  .media-photos img:nth-child(2n){transform:rotate(-1.5deg);}
+  .media-photos img:nth-child(2n+1){transform:rotate(1.5deg);}
+  .media-photos img:hover{transform:scale(1.06) rotate(0deg);z-index:2;position:relative;}
+  .media-video{flex:1;min-width:200px;max-width:230px;}
+  .media-video video{width:100%;border-radius:8px;border:2.5px solid var(--ink);background:#000;}
+  .media-video .media-caption{font-size:.78rem;color:var(--muted);margin-top:8px;font-weight:500;}
+
+  .lightbox{position:fixed;inset:0;background:rgba(21,18,33,.94);display:none;align-items:center;
+    justify-content:center;z-index:200;padding:32px;}
+  .lightbox.open{display:flex;}
+  .lightbox img{max-width:90vw;max-height:85vh;border-radius:10px;border:4px solid var(--lime);}
+  .lightbox-close{position:absolute;top:24px;right:32px;background:var(--lime);border:3px solid var(--ink);
+    color:var(--ink);width:40px;height:40px;border-radius:50%;font-size:1.1rem;cursor:pointer;font-weight:800;}
+  .lightbox-close:hover{background:var(--pink);color:#fff;}
+
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;}
+  .tab-btn{padding:9px 16px;border:2.5px solid var(--ink);border-radius:999px;background:#fff;font-size:.82rem;
+    font-weight:800;color:var(--ink);cursor:pointer;transition:all .15s ease;text-transform:uppercase;}
+  .tab-btn:hover{background:var(--lime);}
+  .tab-btn.active{background:var(--ink);color:var(--lime);}
+  .tab-panel{display:none;}
+  .tab-panel.active{display:block;animation:fadein .3s ease;}
+  @keyframes fadein{from{opacity:0;}to{opacity:1;}}
+
+  .stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-bottom:18px;}
+  .stat-card{border:2.5px solid var(--ink);border-radius:10px;padding:16px;background:#FFF7E8;}
+  .stat-card .num{font-family:'Archivo Black',sans-serif;font-size:1.6rem;color:var(--pink-deep);}
+  .stat-card .lbl{font-size:.78rem;color:var(--muted);margin-top:4px;font-weight:600;}
+  .case-note{color:var(--ink);font-size:.93rem;margin-top:6px;font-weight:500;}
+  .bullet-list{color:var(--muted);font-size:.92rem;}
+  .bullet-list li{padding-left:16px;position:relative;margin-bottom:6px;}
+  .bullet-list li::before{content:'→';position:absolute;left:0;color:var(--pink);font-weight:700;}
+
+  .car-table{width:100%;border-collapse:collapse;font-size:.88rem;}
+  .car-table th{text-align:left;font-family:'Space Grotesk',sans-serif;font-size:.78rem;color:#fff;
+    background:var(--purple);padding:9px 10px;}
+  .car-table td{padding:11px 10px;border-bottom:2px solid #eee;color:var(--ink);vertical-align:top;}
+  .car-table tr:last-child td{border-bottom:none;}
+
+  .takeaway{margin-top:20px;padding:16px 20px;background:var(--ink);color:var(--lime);border-radius:10px;
+    font-size:.92rem;font-weight:600;font-family:'Space Grotesk',sans-serif;}
+
+  /* Skills */
+  .tags{display:flex;flex-wrap:wrap;gap:12px;}
+  .tag{padding:9px 16px;background:#fff;border:2.5px solid var(--ink);border-radius:999px;
+    font-size:.86rem;color:var(--ink);font-weight:700;box-shadow:3px 3px 0 var(--ink);
+    transition:transform .15s ease;}
+  .tag:nth-child(3n+1){transform:rotate(-2deg);}
+  .tag:nth-child(3n+2){transform:rotate(1.5deg);}
+  .tag:nth-child(3n){transform:rotate(-1deg);}
+  .tag:hover{transform:translate(-2px,-2px) rotate(0deg);}
+  .tag.accent{background:var(--pink);color:#fff;}
+
+  /* Achievements */
+  .ach-list{display:flex;flex-direction:column;gap:12px;}
+  .ach-item{border:2.5px solid var(--ink);border-radius:10px;padding:14px 18px;background:#fff;
+    font-size:.92rem;color:var(--ink);font-weight:500;box-shadow:4px 4px 0 var(--lime);}
+  .ach-hidden{display:none;}
+  .ach-hidden.show{display:block;}
+  .toggle-more{margin-top:16px;background:var(--lime);border:2.5px solid var(--ink);color:var(--ink);
+    padding:10px 20px;border-radius:999px;font-size:.85rem;font-weight:800;cursor:pointer;
+    text-transform:uppercase;box-shadow:4px 4px 0 var(--ink);transition:transform .12s ease;}
+  .toggle-more:hover{transform:translate(-2px,-2px);}
+
+  /* Filter gallery */
+  .filter-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+  .filter-chip{padding:9px 18px;border-radius:999px;border:2.5px solid var(--ink);background:#fff;
+    font-size:.82rem;font-weight:800;color:var(--ink);cursor:pointer;transition:all .15s ease;text-transform:uppercase;}
+  .filter-chip:hover{background:var(--sky);}
+  .filter-chip.active{background:var(--purple);color:#fff;}
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;}
+  .gallery-card{border:2.5px solid var(--ink);border-radius:12px;background:#fff;padding:20px;
+    transition:opacity .25s ease, transform .2s ease;box-shadow:4px 4px 0 var(--ink);}
+  .gallery-card:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink);}
+  .gallery-card.hide{display:none;}
+  .gallery-card .g-title{font-size:.98rem;font-weight:800;font-family:'Space Grotesk',sans-serif;}
+  .gallery-card .g-sub{color:var(--purple);font-size:.8rem;font-weight:700;margin-top:2px;}
+  .gallery-card .g-desc{color:var(--muted);font-size:.85rem;margin-top:8px;}
+  .gallery-card .g-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+  .gallery-card .g-tag{font-size:.7rem;padding:3px 10px;border-radius:999px;background:var(--lime);
+    color:var(--ink);font-weight:700;}
+
+  /* Contact */
+  .contact-card{background:var(--ink);color:var(--paper);padding:44px;border-radius:18px;
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;
+    border:3px solid var(--ink);box-shadow:8px 8px 0 var(--pink);position:relative;overflow:hidden;}
+  .contact-card h3{color:#fff;font-size:1.4rem;max-width:22ch;}
+  .contact-links{display:flex;gap:14px;flex-wrap:wrap;position:relative;z-index:2;}
+  .contact-links a{padding:12px 22px;border:2.5px solid var(--lime);border-radius:10px;font-size:.88rem;
+    font-weight:800;color:var(--lime);text-transform:uppercase;transition:all .15s ease;}
+  .contact-links a.primary{background:var(--lime);border-color:var(--lime);color:var(--ink);}
+  .contact-links a:hover{transform:translateY(-2px);}
+
+  footer{padding:40px 32px 60px;color:var(--muted);font-size:.82rem;max-width:980px;margin:0 auto;
+    text-align:center;font-weight:600;}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .reveal{opacity:1;transform:none;transition:none;}
+    .marquee-track{animation:none;}
+  }
+  a:focus-visible, button:focus-visible{outline:3px solid var(--purple);outline-offset:2px;}
+
+  .confetti-piece{position:fixed;width:9px;height:9px;pointer-events:none;z-index:500;border-radius:2px;}
+
+  @media (max-width:860px){
+    .nav-links{display:none;}
+    .burger{display:flex;}
+    main{padding:0 20px;}
+    section{margin:70px 0;}
+    .hero{padding-top:36px;flex-direction:column-reverse;align-items:flex-start;}
+    .quickstats{grid-template-columns:repeat(2,1fr);}
+    .card:nth-child(odd),.card:nth-child(even){transform:none;}
+    .card:hover{transform:translate(-2px,-2px);}
+  }
+</style>
+</head>
+<body>
+
+<div class="topnav">
+  <div class="nav-brand"><span class="dot"></span>Pradyumn Birkhani</div>
+  <nav class="nav-links" id="sideNav">
+    <a href="#about" data-nav>About</a>
+    <a href="#journey" data-nav>Journey</a>
+    <a href="#education" data-nav>Education</a>
+    <a href="#experience" data-nav>Experience</a>
+    <a href="#goatrun" data-nav>Case Study</a>
+    <a href="#projects" data-nav>Projects</a>
+    <a href="#achievements" data-nav>Achievements</a>
+    <a href="#skills" data-nav>Skills</a>
+    <a href="#gallery" data-nav>Gallery</a>
+    <a href="#contact" data-nav>Contact</a>
+  </nav>
+  <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</div>
+<nav class="mobile-menu" id="mobileMenu">
+  <a href="#about" data-nav-mobile>About</a>
+  <a href="#journey" data-nav-mobile>Journey</a>
+  <a href="#education" data-nav-mobile>Education</a>
+  <a href="#experience" data-nav-mobile>Experience</a>
+  <a href="#goatrun" data-nav-mobile>Case Study</a>
+  <a href="#projects" data-nav-mobile>Projects</a>
+  <a href="#leadership" data-nav-mobile>Leadership</a>
+  <a href="#achievements" data-nav-mobile>Achievements</a>
+  <a href="#skills" data-nav-mobile>Skills</a>
+  <a href="#gallery" data-nav-mobile>Gallery</a>
+  <a href="#contact" data-nav-mobile>Contact</a>
+</nav>
+
+<main>
+
+  <section class="hero reveal">
+    <div class="hero-text">
+      <div class="hero-badges">
+        <span class="sticker">🚀 Entrepreneur</span>
+        <span class="sticker">📣 Marketer</span>
+        <span class="sticker">🎤 Speaker</span>
+      </div>
+      <h1>Building<br><span class="hl">Ideas.</span><br>Leading Change.</h1>
+      <p class="roles"><span id="roleText"></span><span class="cursor">|</span></p>
+      <div class="cta-row">
+        <a class="btn btn-pink" href="#contact" id="ctaContact">Get in Touch 🙌</a>
+        <a class="btn btn-lime" href="resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="photo.jpeg" alt="Pradyumn Birkhani">
+      <span class="sticker hero-photo-tag" style="background:var(--sky);">that's me 👋</span>
+    </div>
+  </section>
+
+  <div class="marquee reveal">
+    <div class="marquee-track">
+      <span>₹1L REVENUE IN 2 MONTHS</span><span>350+ B2B CALLS</span><span>250K+ LINKEDIN IMPRESSIONS</span>
+      <span>50+ STUDENTS MENTORED</span><span>2 STARTUPS FOUNDED</span><span>NATIONAL DEBATE FINALIST</span>
+      <span>₹1L REVENUE IN 2 MONTHS</span><span>350+ B2B CALLS</span><span>250K+ LINKEDIN IMPRESSIONS</span>
+      <span>50+ STUDENTS MENTORED</span><span>2 STARTUPS FOUNDED</span><span>NATIONAL DEBATE FINALIST</span>
+    </div>
+  </div>
+
+  <div class="quickstats reveal">
+    <div class="qstat"><div class="num" data-count="350">0</div><div class="lbl">B2B calls made (GOAT Run)</div></div>
+    <div class="qstat"><div class="num" data-count="1" data-prefix="₹" data-suffix="L">0</div><div class="lbl">Revenue generated (Beond)</div></div>
+    <div class="qstat"><div class="num" data-count="50" data-suffix="+">0</div><div class="lbl">Students mentored (Cospire)</div></div>
+    <div class="qstat"><div class="num" data-count="250" data-suffix="K+">0</div><div class="lbl">LinkedIn impressions driven</div></div>
+  </div>
+
+  <section id="about" class="reveal">
+    <div class="sec-head"><span class="sec-num">01</span><h2>About Me</h2></div>
+    <p class="about-text">Passionate about entrepreneurship and marketing, with a knack for leading initiatives through effective communication. I've founded two ventures, interned across marketing and growth roles, and led school-wide initiatives as a student representative — always with a bias toward building things and testing them in the real world.</p>
+  </section>
+
+  <section id="journey" class="reveal">
+    <div class="sec-head"><span class="sec-num">02</span><h2>My Journey</h2></div>
+    <p class="sec-sub">Drag the slider or click a year to move through the milestones.</p>
+    <div class="journey-box">
+      <div class="journey-display" id="journeyDisplay"></div>
+      <div class="journey-track-wrap">
+        <input type="range" class="journey-slider" id="journeySlider" min="0" max="7" step="1" value="7" aria-label="Career journey timeline">
+        <div class="journey-marks" id="journeyMarks"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="reveal">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Education</h2></div>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-date">2025 – 2029</div>
+        <div class="t-title">Masters' Union, Gurugram</div>
+        <div class="t-sub">Undergraduate Programme in Psychology &amp; Marketing</div>
+        <ul class="t-list">
+          <li>Secured the highest GPA in Semester I</li>
+          <li>Mentor at Masters' Union Innovation Lab (MUIL)</li>
+          <li>Member, Masters' Union Ambassadors Council</li>
+        </ul>
+      </div>
+      <div class="t-item">
+        <div class="t-date">2025 – 2028</div>
+        <div class="t-title">Indian Institute of Management, Bangalore</div>
+        <div class="t-sub">Undergraduate Programme in Digital Business &amp; Entrepreneurship · Remote</div>
+      </div>
+      <div class="t-item">
+        <div class="t-date">2011 – 2025</div>
+        <div class="t-title">Amity International School, Saket, New Delhi</div>
+        <div class="t-sub">Class XII: 97.2% · Class X: 93.2%</div>
+        <ul class="t-list">
+          <li>School General Secretary, Sports Captain &amp; House Captain</li>
+          <li>Advisor to the Psychology Club</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="reveal">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Experience</h2></div>
+
+    <div class="card">
+      <span class="featured-tag">🔥 Most Recent</span>
+      <div class="card-top">
+        <div>
+          <div class="card-title">Marketing &amp; Growth Intern</div>
+          <div class="card-sub">Spectacom Global Pvt. Ltd. — The GOAT Run</div>
+        </div>
+        <div class="card-date">Jun – Jul 2026</div>
+      </div>
+      <p class="card-desc">Full case study below — drove B2B outreach, community growth, and content strategy for India's first team-only race. <a href="#goatrun" style="color:var(--pink-deep);font-weight:800;">Jump to case study ↓</a></p>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">Co-Founder</div>
+          <div class="card-sub">Beond — Fashion brand for couple apparel</div>
+        </div>
+        <div class="card-date">Dec 2025 – Feb 2026</div>
+      </div>
+      <ul class="card-desc">
+        <li>Generated ₹1 lakh revenue in 2 months by identifying a gap in the couple's apparel market and building supplier partnerships for curated matching hoodies and T-shirts.</li>
+        <li>Designed a data-led offline growth strategy targeting high-intent young couples, boosting qualified footfall and in-store conversions.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">Co-Builder</div>
+          <div class="card-sub">Cospire · Remote</div>
+        </div>
+        <div class="card-date">2024 – 2025</div>
+      </div>
+      <ul class="card-desc">
+        <li>Reduced student preparation time by ~50% for 100+ students by analyzing 5 business case studies and building strategic frameworks and GD assets within 30 days.</li>
+        <li>Mentored 50+ students in Group Discussions and Personal Interviews as a freelance consultant.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">Marketing Intern</div>
+          <div class="card-sub">Adventure Island Limited, New Delhi</div>
+        </div>
+        <div class="card-date">Jun – Jul 2023</div>
+      </div>
+      <ul class="card-desc">
+        <li>Engaged 500+ daily visitors and boosted participation by ~20% through on-ground crowd engagement initiatives during peak season.</li>
+        <li>Coordinated across operations and marketing teams for seamless event execution.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="goatrun" class="reveal">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Case Study: The GOAT Run</h2></div>
+    <p class="sec-sub">Not yet on my resume — added here because it's the most complete picture of how I work.</p>
+
+    <div class="case-study">
+      <div class="case-head">
+        <h3>Spectacom Global Pvt. Ltd.</h3>
+        <div class="card-date">1 Jun – 31 Jul 2026</div>
+      </div>
+      <div class="case-meta">Growth &amp; marketing internship for The GOAT Run — India's first team-only race. Reporting manager: Yasha.</div>
+
+      <div class="media-panel">
+        <div class="media-photos" id="lightboxGallery">
+          <img src="media/race-banner-pose.jpg" alt="At The GOAT Run activation banner" data-full="media/race-banner-pose.jpg">
+          <img src="media/goat-standee.jpg" alt="Standing at The GOAT Run standee" data-full="media/goat-standee.jpg">
+          <img src="media/team-desk.jpg" alt="Working with the team in-office" data-full="media/team-desk.jpg">
+          <img src="media/pullup-top.jpg" alt="Race activation at DLF Cyberhub, Gurugram" data-full="media/pullup-top.jpg">
+          <img src="media/pullup-mid.jpg" alt="On-ground event setup" data-full="media/pullup-mid.jpg">
+          <img src="media/have-fun.jpg" alt="Have fun at the run activation" data-full="media/have-fun.jpg">
+        </div>
+        <div class="media-video">
+          <video controls playsinline poster="media/pullup-bottom.jpg">
+            <source src="media/goat-reel.mp4" type="video/mp4">
+            Your browser doesn't support embedded video.
+          </video>
+          <div class="media-caption">One of the LinkedIn/Instagram reels I scripted and shot on-site — part of the 67 posts worked on that month.</div>
+        </div>
+      </div>
+
+      <div class="tabs" id="csTabs">
+        <button class="tab-btn active" data-tab="outreach">B2B Outreach</button>
+        <button class="tab-btn" data-tab="community">Creator &amp; Community</button>
+        <button class="tab-btn" data-tab="skills">Skills Applied</button>
+        <button class="tab-btn" data-tab="car">Challenge → Action → Result</button>
+      </div>
+
+      <div class="tab-panel active" data-panel="outreach">
+        <div class="stat-grid">
+          <div class="stat-card"><div class="num">350+</div><div class="lbl">Senior execs &amp; HR heads reached</div></div>
+          <div class="stat-card"><div class="num">40+</div><div class="lbl">Deals closed</div></div>
+          <div class="stat-card"><div class="num">12%</div><div class="lbl">Conversion rate</div></div>
+          <div class="stat-card"><div class="num">35</div><div class="lbl">Qualified leads generated</div></div>
+        </div>
+        <p class="case-note">Drove B2B growth by cold-calling and outreach to senior executives and HR heads across top companies in Gurugram and Delhi NCR.</p>
+        <ul class="bullet-list">
+          <li>100 RWAs outreached across Gurugram</li>
+          <li>65+ schools and 70 colleges/universities across Delhi NCR</li>
+          <li>35 gyms directly outreached; ~120 gyms and Pilates studios mapped for collaboration</li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" data-panel="community">
+        <div class="stat-grid">
+          <div class="stat-card"><div class="num">150</div><div class="lbl">UGC creators outreached</div></div>
+          <div class="stat-card"><div class="num">100</div><div class="lbl">Influencers outreached</div></div>
+          <div class="stat-card"><div class="num">Top 10</div><div class="lbl">Creators shortlisted</div></div>
+          <div class="stat-card"><div class="num">250K+</div><div class="lbl">LinkedIn impressions in a month</div></div>
+        </div>
+        <p class="case-note">Grew LinkedIn presence from scratch to 2.5 lakh+ impressions within a month, driving client engagement and lead generation.</p>
+        <ul class="bullet-list">
+          <li>Worked on 67 LinkedIn posts and generated 15 new content ideas</li>
+          <li>Produced 2 ads and 1 episode as part of the content work</li>
+          <li>Engaged with running communities on Reddit and Instagram to build organic awareness</li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" data-panel="skills">
+        <table class="car-table">
+          <tr><th>Skill</th><th>Applied</th><th>Observed</th></tr>
+          <tr><td>Content strategy</td><td>Built calendars, drafted 67 posts, analyzed performance</td><td>Reviewed competitor patterns</td></tr>
+          <tr><td>Business development</td><td>B2B calls, lead generation, outreach playbook</td><td>Observed senior-level pitching</td></tr>
+          <tr><td>Community marketing</td><td>Reddit + Instagram engagement, UGC + influencer outreach</td><td>Learned channel-specific patterns</td></tr>
+          <tr><td>Partnership outreach</td><td>RWAs, schools, colleges, gyms, fitness studios</td><td>Observed activation workflows</td></tr>
+        </table>
+        <div class="takeaway">The shift: from executing individual tasks to owning a repeatable marketing pipeline.</div>
+      </div>
+
+      <div class="tab-panel" data-panel="car">
+        <table class="car-table">
+          <tr><th>Challenge</th><th>Action</th><th>Result</th></tr>
+          <tr><td>Cold outreach had low context</td><td>Built and tested a cold outreach playbook with people in-office; refined it from feedback</td><td>A repeatable approach for B2B calls and outreach</td></tr>
+          <tr><td>Organic channels needed relevance</td><td>Focused Reddit and Instagram engagement around running communities instead of generic promotion</td><td>Consistent community-facing awareness work</td></tr>
+          <tr><td>Large outreach needed structure</td><td>Built lead sheets and databases across B2B, gyms, schools, colleges, RWAs and creators</td><td>Scalable outreach pipeline with trackable leads</td></tr>
+        </table>
+        <div class="takeaway">Biggest takeaway: good marketing isn't one post or one pitch — it's a system of experiments, conversations, and follow-through.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <div class="sec-head"><span class="sec-num">06</span><h2>Academic Projects</h2></div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">Pragati</div>
+          <div class="card-sub">Co-Founder</div>
+        </div>
+        <div class="card-date">2024</div>
+      </div>
+      <ul class="card-desc">
+        <li>An AI-driven app combining personal growth, well-being, and self-development, integrating AI-powered development tools with gamification.</li>
+        <li>Launched the app prototype and received strong response from 100+ customers.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">The Dabbba</div>
+          <div class="card-sub">Co-Founder</div>
+        </div>
+        <div class="card-date">2025</div>
+      </div>
+      <ul class="card-desc">
+        <li>A subscription-based homemade meal service connecting students with home chefs, addressing food insecurity among young professionals in metro cities.</li>
+        <li>Scaled from concept to pilot execution with 40 paying subscribers and a 6-day payback period.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="leadership" class="reveal">
+    <div class="sec-head"><span class="sec-num">07</span><h2>Positions of Responsibility</h2></div>
+    <div class="card">
+      <div class="card-top">
+        <div>
+          <div class="card-title">School General Secretary, Sports Captain &amp; House Captain</div>
+          <div class="card-sub">Amity International School, Saket</div>
+        </div>
+      </div>
+      <ul class="card-desc">
+        <li>Led school-wide initiatives and represented the student body in administrative decisions impacting 1,000+ students.</li>
+        <li>Advised the school's Psychology Club, "Amicredence," driving mental health awareness campaigns across Delhi.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="achievements" class="reveal">
+    <div class="sec-head"><span class="sec-num">08</span><h2>Achievements &amp; Extracurriculars</h2></div>
+    <div class="ach-list" id="achList">
+      <div class="ach-item">🏆 National Finalist, IIM Lucknow's Joust Debate Championship — competed against CAT graduates while in Class 11.</div>
+      <div class="ach-item">🎯 All India Rank 52, SRCC National Economics Olympiad; qualified for Round 2 of the International Economics Olympiad.</div>
+      <div class="ach-item">💡 Finalist, IIT Madras Innovation &amp; Entrepreneurship Olympiad.</div>
+      <div class="ach-item ach-hidden">📚 Completed the Young Leaders Programme at IIM Lucknow and the Skill Development Programme at IIT Bombay.</div>
+      <div class="ach-item ach-hidden">🥇 National-level gold medals in the Unified International English Olympiad, National Talent Search Examination, and Hindi Olympiad.</div>
+      <div class="ach-item ach-hidden">🧮 Rank 14 nationally, International Mental Math Olympiad; Rising Performer title at the Clash of Pi Mathematics Olympiad.</div>
+      <div class="ach-item ach-hidden">🏏 Represented the school cricket team at the zonal level; performed in multiple Hindi debates, theatre productions, and zonal Hindi plays.</div>
+    </div>
+    <button class="toggle-more" id="toggleAch">Show more ↓</button>
+  </section>
+
+  <section id="skills" class="reveal">
+    <div class="sec-head"><span class="sec-num">09</span><h2>Skills</h2></div>
+    <div class="tags">
+      <span class="tag accent">Marketing</span>
+      <span class="tag accent">Leadership</span>
+      <span class="tag accent">Public Speaking</span>
+      <span class="tag accent">Business Strategy</span>
+      <span class="tag accent">Entrepreneurship</span>
+      <span class="tag">Debate</span>
+      <span class="tag">Theatre</span>
+      <span class="tag">Cricket</span>
+    </div>
+  </section>
+
+  <section id="gallery" class="reveal">
+    <div class="sec-head"><span class="sec-num">10</span><h2>Explore My Work</h2></div>
+    <p class="sec-sub">Filter everything I've built or led by category.</p>
+    <div class="filter-row" id="filterRow">
+      <button class="filter-chip active" data-filter="all">All</button>
+      <button class="filter-chip" data-filter="marketing">Marketing</button>
+      <button class="filter-chip" data-filter="entrepreneurship">Entrepreneurship</button>
+      <button class="filter-chip" data-filter="leadership">Leadership</button>
+      <button class="filter-chip" data-filter="academic">Academic</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-card" data-tags="marketing">
+        <div class="g-title">The GOAT Run</div>
+        <div class="g-sub">Marketing &amp; Growth Intern, Spectacom Global</div>
+        <div class="g-desc">350+ B2B calls, 40+ deals closed, 250K+ LinkedIn impressions driven in a month.</div>
+        <div class="g-tags"><span class="g-tag">Marketing</span></div>
+      </div>
+      <div class="gallery-card" data-tags="entrepreneurship marketing">
+        <div class="g-title">Beond</div>
+        <div class="g-sub">Co-Founder</div>
+        <div class="g-desc">Couple-apparel brand that generated ₹1 lakh revenue in its first 2 months.</div>
+        <div class="g-tags"><span class="g-tag">Entrepreneurship</span><span class="g-tag">Marketing</span></div>
+      </div>
+      <div class="gallery-card" data-tags="leadership academic">
+        <div class="g-title">Cospire</div>
+        <div class="g-sub">Co-Builder</div>
+        <div class="g-desc">Mentored 50+ students in GD/PI prep, cutting prep time by ~50%.</div>
+        <div class="g-tags"><span class="g-tag">Leadership</span><span class="g-tag">Academic</span></div>
+      </div>
+      <div class="gallery-card" data-tags="marketing">
+        <div class="g-title">Adventure Island</div>
+        <div class="g-sub">Marketing Intern</div>
+        <div class="g-desc">Boosted on-ground visitor participation by ~20% during peak season.</div>
+        <div class="g-tags"><span class="g-tag">Marketing</span></div>
+      </div>
+      <div class="gallery-card" data-tags="entrepreneurship academic">
+        <div class="g-title">Pragati</div>
+        <div class="g-sub">Co-Founder</div>
+        <div class="g-desc">AI-driven personal growth app; prototype drew 100+ early customers.</div>
+        <div class="g-tags"><span class="g-tag">Entrepreneurship</span><span class="g-tag">Academic</span></div>
+      </div>
+      <div class="gallery-card" data-tags="entrepreneurship academic">
+        <div class="g-title">The Dabbba</div>
+        <div class="g-sub">Co-Founder</div>
+        <div class="g-desc">Subscription home-cooked meal service; scaled to 40 paying subscribers.</div>
+        <div class="g-tags"><span class="g-tag">Entrepreneurship</span><span class="g-tag">Academic</span></div>
+      </div>
+      <div class="gallery-card" data-tags="leadership">
+        <div class="g-title">School General Secretary</div>
+        <div class="g-sub">Amity International School</div>
+        <div class="g-desc">Represented 1,000+ students in administrative decisions as Sports &amp; House Captain.</div>
+        <div class="g-tags"><span class="g-tag">Leadership</span></div>
+      </div>
+      <div class="gallery-card" data-tags="academic leadership">
+        <div class="g-title">Joust Debate Championship</div>
+        <div class="g-sub">National Finalist, IIM Lucknow</div>
+        <div class="g-desc">Competed against CAT graduates as a Class 11 student.</div>
+        <div class="g-tags"><span class="g-tag">Academic</span><span class="g-tag">Leadership</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="sec-head"><span class="sec-num">11</span><h2>Contact</h2></div>
+    <div class="contact-card">
+      <h3>Have an opportunity or idea worth building together? 🎉</h3>
+      <div class="contact-links">
+        <a class="primary" href="mailto:pbirkhani@gmail.com?subject=Let's%20connect" id="ctaEmail">Email Me</a>
+        <a href="tel:+918800513078">+91 880 051 3078</a>
+        <!-- EDIT: replace # with your real LinkedIn URL -->
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2026 Pradyumn Birkhani. Built with HTML, CSS &amp; JavaScript — and a little confetti.</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">✕</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script>
+  // Mobile menu toggle
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    burgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+  document.querySelectorAll('[data-nav-mobile]').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Scrollspy
+  const sections = document.querySelectorAll('main section[id]');
+  const navLinks = document.querySelectorAll('[data-nav]');
+  const spyObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
+  sections.forEach(sec => spyObserver.observe(sec));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // Rotating role typing effect
+  const roles = ['Entrepreneur.', 'Marketing Enthusiast.', 'Speaker.'];
+  const roleEl = document.getElementById('roleText');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reducedMotion) {
+    roleEl.textContent = roles.join(' ');
+  } else {
+    let ri = 0, ci = 0, deleting = false;
+    function typeLoop(){
+      const current = roles[ri];
+      if (!deleting) {
+        ci++;
+        roleEl.textContent = current.slice(0, ci);
+        if (ci === current.length) { deleting = true; setTimeout(typeLoop, 1200); return; }
+      } else {
+        ci--;
+        roleEl.textContent = current.slice(0, ci);
+        if (ci === 0) { deleting = false; ri = (ri + 1) % roles.length; }
+      }
+      setTimeout(typeLoop, deleting ? 35 : 65);
+    }
+    typeLoop();
+  }
+
+  // Count-up stats
+  function animateCount(el){
+    const target = parseFloat(el.getAttribute('data-count'));
+    const prefix = el.getAttribute('data-prefix') || '';
+    const suffix = el.getAttribute('data-suffix') || '';
+    const duration = 1100;
+    const start = performance.now();
+    function step(now){
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const value = Math.round(target * eased);
+      el.textContent = prefix + value + suffix;
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  const countEls = document.querySelectorAll('[data-count]');
+  const countObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCount(entry.target);
+        countObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  countEls.forEach(el => countObserver.observe(el));
+
+  // Journey timeline slider
+  const journeyData = [
+    { date: '2011', title: 'Joined Amity International School', sub: 'Saket, New Delhi', desc: 'Began schooling that would later lead to head-boy level leadership roles.' },
+    { date: '2020 – 2025', title: 'School General Secretary, Sports & House Captain', sub: 'Amity International School', desc: 'Led school-wide initiatives and represented 1,000+ students in administrative decisions.' },
+    { date: 'Jun – Jul 2023', title: 'Marketing Intern', sub: 'Adventure Island Limited', desc: 'Boosted on-ground visitor participation by ~20% through crowd engagement initiatives.' },
+    { date: '2024', title: 'Co-Founder, Pragati', sub: 'Academic Project', desc: 'Built an AI-driven personal growth app; prototype drew 100+ early customers.' },
+    { date: '2024 – 2025', title: 'Co-Builder', sub: 'Cospire', desc: 'Mentored 50+ students in GD/PI prep, cutting their prep time by roughly half.' },
+    { date: '2025', title: 'Started Masters\' Union & IIM Bangalore', sub: 'Psychology & Marketing / Digital Business & Entrepreneurship', desc: 'Secured the highest GPA in Semester I at Masters\' Union while pursuing IIMB remotely.' },
+    { date: 'Dec 2025 – Feb 2026', title: 'Co-Founder, Beond', sub: 'Couple-apparel brand', desc: 'Generated ₹1 lakh revenue in 2 months through supplier partnerships and offline growth strategy.' },
+    { date: 'Jun – Jul 2026', title: 'Marketing & Growth Intern', sub: 'Spectacom Global — The GOAT Run', desc: '350+ B2B calls, 40+ deals closed, and 250K+ LinkedIn impressions driven in a single month.' }
+  ];
+  const journeySlider = document.getElementById('journeySlider');
+  const journeyDisplay = document.getElementById('journeyDisplay');
+  const journeyMarks = document.getElementById('journeyMarks');
+
+  journeyData.forEach((m, i) => {
+    const markEl = document.createElement('div');
+    markEl.className = 'journey-mark' + (i === journeyData.length - 1 ? ' active' : '');
+    markEl.textContent = m.date.split(' ')[0].split('–')[0].trim();
+    markEl.dataset.index = i;
+    markEl.addEventListener('click', () => {
+      journeySlider.value = i;
+      renderJourney(i);
+    });
+    journeyMarks.appendChild(markEl);
+  });
+
+  function renderJourney(index){
+    const m = journeyData[index];
+    journeyDisplay.innerHTML =
+      '<div class="journey-date">' + m.date + '</div>' +
+      '<div class="journey-title">' + m.title + '</div>' +
+      '<div class="journey-sub">' + m.sub + '</div>' +
+      '<div class="journey-desc">' + m.desc + '</div>';
+    document.querySelectorAll('.journey-mark').forEach(el => {
+      el.classList.toggle('active', parseInt(el.dataset.index, 10) === index);
+    });
+  }
+  journeySlider.addEventListener('input', () => renderJourney(parseInt(journeySlider.value, 10)));
+  renderJourney(journeyData.length - 1);
+
+  // Filterable gallery
+  const filterChips = document.querySelectorAll('.filter-chip');
+  const galleryCards = document.querySelectorAll('.gallery-card');
+  filterChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      filterChips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      const filter = chip.getAttribute('data-filter');
+      galleryCards.forEach(card => {
+        const tags = card.getAttribute('data-tags');
+        const match = filter === 'all' || tags.includes(filter);
+        card.classList.toggle('hide', !match);
+      });
+    });
+  });
+
+  // Case study tabs
+  const tabBtns = document.querySelectorAll('#csTabs .tab-btn');
+  const panels = document.querySelectorAll('.tab-panel');
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabBtns.forEach(b => b.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelector('[data-panel="' + btn.getAttribute('data-tab') + '"]').classList.add('active');
+    });
+  });
+
+  // Lightbox for case study photos
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxClose = document.getElementById('lightboxClose');
+  document.querySelectorAll('#lightboxGallery img').forEach(img => {
+    img.addEventListener('click', () => {
+      lightboxImg.src = img.getAttribute('data-full');
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('open');
+    });
+  });
+  function closeLightbox(){ lightbox.classList.remove('open'); lightboxImg.src=''; }
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+
+  // Achievements show more/less
+  const toggleAch = document.getElementById('toggleAch');
+  const hiddenAch = document.querySelectorAll('.ach-hidden');
+  toggleAch.addEventListener('click', () => {
+    const expanded = hiddenAch[0].classList.toggle('show');
+    hiddenAch.forEach(el => el.classList.toggle('show', expanded));
+    toggleAch.textContent = expanded ? 'Show less ↑' : 'Show more ↓';
+  });
+
+  // Confetti burst
+  const confettiColors = ['#FF3E88', '#D4FF3D', '#6C4CE0', '#3EC6FF', '#151221'];
+  function burstConfetti(x, y){
+    if (reducedMotion) return;
+    for (let i = 0; i < 26; i++) {
+      const piece = document.createElement('div');
+      piece.className = 'confetti-piece';
+      piece.style.left = x + 'px';
+      piece.style.top = y + 'px';
+      piece.style.background = confettiColors[Math.floor(Math.random() * confettiColors.length)];
+      const angle = Math.random() * Math.PI * 2;
+      const dist = 80 + Math.random() * 140;
+      const dx = Math.cos(angle) * dist;
+      const dy = Math.sin(angle) * dist - 40;
+      const rot = Math.random() * 720 - 360;
+      piece.animate([
+        { transform: 'translate(0,0) rotate(0deg)', opacity: 1 },
+        { transform: `translate(${dx}px, ${dy + 220}px) rotate(${rot}deg)`, opacity: 0 }
+      ], { duration: 900 + Math.random() * 400, easing: 'cubic-bezier(.2,.7,.3,1)' });
+      document.body.appendChild(piece);
+      setTimeout(() => piece.remove(), 1400);
+    }
+  }
+  document.getElementById('ctaContact').addEventListener('click', (e) => {
+    burstConfetti(e.clientX, e.clientY);
+  });
+  document.getElementById('ctaEmail').addEventListener('click', (e) => {
+    burstConfetti(e.clientX, e.clientY);
+  });
+</script>
+
+</body>
+</html>
